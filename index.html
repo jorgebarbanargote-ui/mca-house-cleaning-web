@@ -517,8 +517,11 @@ footer{background:linear-gradient(180deg,#030812 0%,#050D1F 100%);color:#fff;pad
   .areas-g{grid-template-columns:1fr}
   .foot-g{grid-template-columns:1fr;gap:32px}
   .hero-trust{grid-template-columns:repeat(2,auto)}
+  .hero-cnt{text-align:center;padding-top:76px}
   .hero-actions{flex-direction:row;flex-wrap:nowrap;justify-content:center;align-items:stretch;gap:8px;margin-bottom:40px}
   .hero-actions .btn-hero{padding:10px 14px;font-size:.8rem;white-space:nowrap;flex:0 1 auto;border-radius:40px}
+  .hero-trust{margin-left:auto;margin-right:auto}
+  .hero-ai-wrap{margin-left:auto;margin-right:auto}
   .hero-h1{font-size:clamp(1.32rem,6.6vw,1.92rem);line-height:1.15}
   .btn-lg{padding:8px 16px;font-size:.88rem;width:72%;max-width:260px}
   .ribbon-i{grid-template-columns:1fr 1fr}
@@ -532,7 +535,8 @@ footer{background:linear-gradient(180deg,#030812 0%,#050D1F 100%);color:#fff;pad
   .rev-g{grid-template-columns:1fr}
   .rev-c{flex:0 0 100%}
   .spc-cards-2{grid-template-columns:1fr 1fr}
-  .spc-steppers{grid-template-columns:1fr 1fr}
+  .spc-steppers{grid-template-columns:1fr}
+  .spc-stepper{min-width:0}
   .spc-freq-row{grid-template-columns:repeat(2,1fr)}
   .spc-price{font-size:3.6rem}
   .wrap,.wrap-wide{padding:0 20px;width:100%;box-sizing:border-box}
@@ -626,7 +630,7 @@ footer{background:linear-gradient(180deg,#030812 0%,#050D1F 100%);color:#fff;pad
         <a href="https://wa.me/17863570624?text=%F0%9F%93%8D%20From%20mcahousecleaning.com%0A%0AHi%20MCA%21%20I%20found%20you%20on%20your%20website%20and%20I%20need%20cleaning%20services.%20Here%20are%20my%20details%3A%0A%0A%F0%9F%8F%A0%20Service%3A%20%28Standard%20/%20Deep%20/%20Commercial%29%0A%F0%9F%9B%8F%20Bedrooms%3A%20%0A%F0%9F%9A%BF%20Bathrooms%3A%20%0A%F0%9F%93%85%20Preferred%20date%3A%20%0A%F0%9F%93%8D%20City%20/%20Zip%20code%3A%20%0A%F0%9F%92%AC%20Special%20requests%3A%20" target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 22px;font-size:.85rem" data-t="nav_cta">Get Estimate</a>
       </div>
       <button class="lang-btn lang-btn-mob" onclick="toggleLang()" id="langBtnMob">🇪🇸 ES</button>
-      <button class="ham" onclick="openMob()" aria-label="Menu"><span></span><span></span><span></span></button>
+      <button class="ham" onclick="toggleMob()" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
@@ -1545,6 +1549,7 @@ window.addEventListener('scroll',()=>document.getElementById('nav').classList.to
 // MOBILE NAV
 function openMob(){document.getElementById('mobNav').classList.add('on');document.body.style.overflow='hidden'}
 function closeMob(){document.getElementById('mobNav').classList.remove('on');document.body.style.overflow=''}
+function toggleMob(){const m=document.getElementById('mobNav');m.classList.contains('on')?closeMob():openMob()}
 
 // FADE-UP OBSERVER
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target)}}),{threshold:.08});
