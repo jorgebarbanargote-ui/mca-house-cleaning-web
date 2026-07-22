@@ -139,7 +139,10 @@ a{text-decoration:none;color:inherit}img{max-width:100%;display:block}ul{list-st
 .hero-h1{font-family:'Syne',sans-serif;font-size:clamp(1.8rem,4.2vw,3.8rem);font-weight:800;line-height:1.02;letter-spacing:-.02em;color:#BAE6FD;margin-bottom:24px;text-shadow:0 0 30px rgba(56,189,248,.5),0 0 60px rgba(37,99,235,.3)}
 .hero-h1 .line-accent{display:block;background:linear-gradient(90deg,var(--cyan) 0%,#60A5FA 50%,var(--cyan) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 0 28px rgba(56,189,248,.8))}
 .hero-sub{font-size:clamp(1rem,2vw,1.2rem);color:rgba(255,255,255,.72);line-height:1.7;max-width:520px;margin-bottom:40px;font-weight:400}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
+.btn-hero{padding:12px 24px;font-size:.9rem;border-radius:44px}
+.hero-actions .btn-whatsapp{box-shadow:0 4px 16px rgba(37,211,102,.35);animation:none}
+.hero-actions .btn-whatsapp svg{width:17px;height:17px}
 .btn-whatsapp{background:#25D366;color:#fff;border:none;display:flex;align-items:center;gap:8px;box-shadow:0 4px 20px rgba(37,211,102,.45),0 0 30px rgba(37,211,102,.2);animation:btnFloat 3s ease-in-out infinite .5s}
 .btn-whatsapp:hover{background:#1ebe5d;color:#fff;transform:translateY(-3px);box-shadow:0 10px 40px rgba(37,211,102,.6),0 0 50px rgba(37,211,102,.3)}
 .hero-trust{display:grid;grid-template-columns:repeat(4,auto);gap:12px;width:fit-content}
@@ -514,8 +517,9 @@ footer{background:linear-gradient(180deg,#030812 0%,#050D1F 100%);color:#fff;pad
   .areas-g{grid-template-columns:1fr}
   .foot-g{grid-template-columns:1fr;gap:32px}
   .hero-trust{grid-template-columns:repeat(2,auto)}
-  .hero-actions{flex-direction:column;align-items:center;gap:10px}
-  .hero-h1{font-size:clamp(1.1rem,5.5vw,1.6rem);line-height:1.15}
+  .hero-actions{flex-direction:row;flex-wrap:nowrap;justify-content:center;align-items:stretch;gap:8px;margin-bottom:40px}
+  .hero-actions .btn-hero{padding:10px 14px;font-size:.8rem;white-space:nowrap;flex:0 1 auto;border-radius:40px}
+  .hero-h1{font-size:clamp(1.32rem,6.6vw,1.92rem);line-height:1.15}
   .btn-lg{padding:8px 16px;font-size:.88rem;width:72%;max-width:260px}
   .ribbon-i{grid-template-columns:1fr 1fr}
   .ribbon-txt{white-space:normal;font-size:.75rem}
@@ -618,10 +622,10 @@ footer{background:linear-gradient(180deg,#030812 0%,#050D1F 100%);color:#fff;pad
       </div>
       <div class="nav-cta">
         <a href="https://wa.me/17863570624" target="_blank" rel="noopener" class="nav-tel">📞 (786) 357-0624</a>
-        <button class="lang-btn" id="langBtn" onclick="toggleLang()">ES</button>
+        <button class="lang-btn" id="langBtn" onclick="toggleLang()">🇪🇸 ES</button>
         <a href="https://wa.me/17863570624?text=%F0%9F%93%8D%20From%20mcahousecleaning.com%0A%0AHi%20MCA%21%20I%20found%20you%20on%20your%20website%20and%20I%20need%20cleaning%20services.%20Here%20are%20my%20details%3A%0A%0A%F0%9F%8F%A0%20Service%3A%20%28Standard%20/%20Deep%20/%20Commercial%29%0A%F0%9F%9B%8F%20Bedrooms%3A%20%0A%F0%9F%9A%BF%20Bathrooms%3A%20%0A%F0%9F%93%85%20Preferred%20date%3A%20%0A%F0%9F%93%8D%20City%20/%20Zip%20code%3A%20%0A%F0%9F%92%AC%20Special%20requests%3A%20" target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 22px;font-size:.85rem" data-t="nav_cta">Get Estimate</a>
       </div>
-      <button class="lang-btn lang-btn-mob" onclick="toggleLang()" id="langBtnMob">ES</button>
+      <button class="lang-btn lang-btn-mob" onclick="toggleLang()" id="langBtnMob">🇪🇸 ES</button>
       <button class="ham" onclick="openMob()" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -655,8 +659,8 @@ footer{background:linear-gradient(180deg,#030812 0%,#050D1F 100%);color:#fff;pad
     </h1>
     <p class="hero-sub" data-t="hero_sub">Serving Miami-Dade &amp; Broward County with reliable, detailed, and affordable residential and commercial cleaning services.</p>
     <div class="hero-actions">
-      <a href="https://wa.me/17863570624?text=%F0%9F%93%8D%20From%20mcahousecleaning.com%0A%0AHi%20MCA%21%20I%20found%20you%20on%20your%20website%20and%20I%20need%20cleaning%20services.%20Here%20are%20my%20details%3A%0A%0A%F0%9F%8F%A0%20Service%3A%20%28Standard%20/%20Deep%20/%20Commercial%29%0A%F0%9F%9B%8F%20Bedrooms%3A%20%0A%F0%9F%9A%BF%20Bathrooms%3A%20%0A%F0%9F%93%85%20Preferred%20date%3A%20%0A%F0%9F%93%8D%20City%20/%20Zip%20code%3A%20%0A%F0%9F%92%AC%20Special%20requests%3A%20" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-t="hero_btn1" data-en-href="https://wa.me/17863570624?text=%F0%9F%93%8D%20From%20mcahousecleaning.com%0A%0AHi%20MCA%21%20I%20found%20you%20on%20your%20website%20and%20I%20need%20cleaning%20services.%20Here%20are%20my%20details%3A%0A%0A%F0%9F%8F%A0%20Service%3A%20%28Standard%20/%20Deep%20/%20Commercial%29%0A%F0%9F%9B%8F%20Bedrooms%3A%20%0A%F0%9F%9A%BF%20Bathrooms%3A%20%0A%F0%9F%93%85%20Preferred%20date%3A%20%0A%F0%9F%93%8D%20City%20/%20Zip%20code%3A%20%0A%F0%9F%92%AC%20Special%20requests%3A%20" data-es-href="https://wa.me/17863570624?text=📍%20Desde%20mcahousecleaning.com%20—%20Botón%20Hero%0A%0AHola!%20Me%20gustaría%20un%20estimado%20gratis%20de%20limpieza.">Get Free Estimate →</a>
-      <a href="https://wa.me/17863570624?text=Hello!%20I'd%20like%20to%20know%20more%20about%20your%20cleaning%20services." target="_blank" rel="noopener" class="btn btn-lg btn-whatsapp" data-t="hero_btn2" data-en-href="https://wa.me/17863570624?text=📍%20From%20mcahousecleaning.com%20—%20Hero%20Button%0A%0AHi!%20I%27d%20like%20to%20know%20more%20about%20your%20cleaning%20services." data-es-href="https://wa.me/17863570624?text=%F0%9F%93%8D%20Desde%20mcahousecleaning.com%0A%0A%C2%A1Hola%20MCA%21%20Los%20encontr%C3%A9%20en%20su%20p%C3%A1gina%20web%20y%20necesito%20servicio%20de%20limpieza.%20Aqu%C3%AD%20mis%20datos%3A%0A%0A%F0%9F%8F%A0%20Servicio%3A%20%28Est%C3%A1ndar%20/%20Profundo%20/%20Comercial%29%0A%F0%9F%9B%8F%20Habitaciones%3A%20%0A%F0%9F%9A%BF%20Ba%C3%B1os%3A%20%0A%F0%9F%93%85%20Fecha%20preferida%3A%20%0A%F0%9F%93%8D%20Ciudad%20/%20C%C3%B3digo%20postal%3A%20%0A%F0%9F%92%AC%20Solicitudes%20especiales%3A%20"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.522 5.852L.057 23.784a.5.5 0 0 0 .606.65l6.098-1.597A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.886 0-3.65-.52-5.154-1.424l-.369-.22-3.821 1.001 1.02-3.73-.241-.383A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg> WhatsApp</a>
+      <a href="https://wa.me/17863570624?text=%F0%9F%93%8D%20From%20mcahousecleaning.com%0A%0AHi%20MCA%21%20I%20found%20you%20on%20your%20website%20and%20I%20need%20cleaning%20services.%20Here%20are%20my%20details%3A%0A%0A%F0%9F%8F%A0%20Service%3A%20%28Standard%20/%20Deep%20/%20Commercial%29%0A%F0%9F%9B%8F%20Bedrooms%3A%20%0A%F0%9F%9A%BF%20Bathrooms%3A%20%0A%F0%9F%93%85%20Preferred%20date%3A%20%0A%F0%9F%93%8D%20City%20/%20Zip%20code%3A%20%0A%F0%9F%92%AC%20Special%20requests%3A%20" target="_blank" rel="noopener" class="btn btn-primary btn-hero" data-t="hero_btn1" data-en-href="https://wa.me/17863570624?text=%F0%9F%93%8D%20From%20mcahousecleaning.com%0A%0AHi%20MCA%21%20I%20found%20you%20on%20your%20website%20and%20I%20need%20cleaning%20services.%20Here%20are%20my%20details%3A%0A%0A%F0%9F%8F%A0%20Service%3A%20%28Standard%20/%20Deep%20/%20Commercial%29%0A%F0%9F%9B%8F%20Bedrooms%3A%20%0A%F0%9F%9A%BF%20Bathrooms%3A%20%0A%F0%9F%93%85%20Preferred%20date%3A%20%0A%F0%9F%93%8D%20City%20/%20Zip%20code%3A%20%0A%F0%9F%92%AC%20Special%20requests%3A%20" data-es-href="https://wa.me/17863570624?text=📍%20Desde%20mcahousecleaning.com%20—%20Botón%20Hero%0A%0AHola!%20Me%20gustaría%20un%20estimado%20gratis%20de%20limpieza.">Get Free Estimate →</a>
+      <a href="https://wa.me/17863570624?text=Hello!%20I'd%20like%20to%20know%20more%20about%20your%20cleaning%20services." target="_blank" rel="noopener" class="btn btn-whatsapp btn-hero" data-t="hero_btn2" data-en-href="https://wa.me/17863570624?text=📍%20From%20mcahousecleaning.com%20—%20Hero%20Button%0A%0AHi!%20I%27d%20like%20to%20know%20more%20about%20your%20cleaning%20services." data-es-href="https://wa.me/17863570624?text=%F0%9F%93%8D%20Desde%20mcahousecleaning.com%0A%0A%C2%A1Hola%20MCA%21%20Los%20encontr%C3%A9%20en%20su%20p%C3%A1gina%20web%20y%20necesito%20servicio%20de%20limpieza.%20Aqu%C3%AD%20mis%20datos%3A%0A%0A%F0%9F%8F%A0%20Servicio%3A%20%28Est%C3%A1ndar%20/%20Profundo%20/%20Comercial%29%0A%F0%9F%9B%8F%20Habitaciones%3A%20%0A%F0%9F%9A%BF%20Ba%C3%B1os%3A%20%0A%F0%9F%93%85%20Fecha%20preferida%3A%20%0A%F0%9F%93%8D%20Ciudad%20/%20C%C3%B3digo%20postal%3A%20%0A%F0%9F%92%AC%20Solicitudes%20especiales%3A%20"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.522 5.852L.057 23.784a.5.5 0 0 0 .606.65l6.098-1.597A11.947 11.947 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.886 0-3.65-.52-5.154-1.424l-.369-.22-3.821 1.001 1.02-3.73-.241-.383A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg> WhatsApp</a>
     </div>
     <div class="hero-trust">
       <div class="trust-glass"><span class="dot"></span><span data-t="trust1">Licensed &amp; Insured</span></div>
@@ -997,7 +1001,7 @@ footer{background:linear-gradient(180deg,#030812 0%,#050D1F 100%);color:#fff;pad
         <div class="stat-line"></div>
       </div>
       <div class="stat-c fu fu-delay-1">
-        <span class="stat-num"><span id="homesStatNum">374</span></span>
+        <span class="stat-num"><span id="homesStatNum">374</span><span class="suf">+</span></span>
         <span class="stat-lbl" data-t="stat_lbl2">Homes Cleaned</span>
         <div class="stat-line"></div>
       </div>
@@ -1367,7 +1371,7 @@ function getHomesCount(){
 function applyHomesCount(){
   const n=getHomesCount();
   const s=document.getElementById('homesStatNum');
-  if(s)s.textContent=n+' & counting';
+  if(s)s.textContent=n;
   const a=document.getElementById('homesAboutNum');
   if(a)a.textContent=n;
   return n;
@@ -1520,9 +1524,9 @@ function applyLang(l){
   document.querySelectorAll('option[data-'+l+']').forEach(opt=>{opt.textContent=opt.getAttribute('data-'+l)});
   document.querySelectorAll('[data-'+l+'-href]').forEach(el=>{el.href=el.getAttribute('data-'+l+'-href')});
   const btn=document.getElementById('langBtn');
-  if(btn){btn.textContent=l==='en'?'ES':'EN';btn.classList.toggle('es-active',l==='es')}
+  if(btn){btn.textContent=l==='en'?'🇪🇸 ES':'🇺🇸 EN';btn.classList.toggle('es-active',l==='es')}
   const btnMob=document.getElementById('langBtnMob');
-  if(btnMob){btnMob.textContent=l==='en'?'ES':'EN';btnMob.classList.toggle('es-active',l==='es')}
+  if(btnMob){btnMob.textContent=l==='en'?'🇪🇸 ES':'🇺🇸 EN';btnMob.classList.toggle('es-active',l==='es')}
   const greet=document.getElementById('chatGreet');if(greet&&d.chat_greet)greet.textContent=d.chat_greet;
   const inp=document.getElementById('chatInp');if(inp)inp.placeholder=l==='es'?'Escribe tu pregunta...':'Type your question...';
   const heroInp=document.getElementById('heroAiInp');if(heroInp)heroInp.placeholder=l==='es'?'Pregunta sobre precios, servicios, disponibilidad...':'Ask about pricing, services, availability...';
@@ -1628,21 +1632,21 @@ function spcReset(){
 window.addEventListener('pageshow',spcReset);
 // GALLERY LIGHTBOX
 const galData=[
-  {src:'assets/gallery/gallery-01.jpg',title:'Kitchen Cleaning',desc:'Cabinets, appliances & surfaces'},
-  {src:'assets/gallery/gallery-02.jpg',title:'Living Room',desc:'Dusted, vacuumed & polished'},
-  {src:'assets/gallery/gallery-03.jpg',title:'Family Room',desc:'Spotless floors, surfaces & décor'},
-  {src:'assets/gallery/gallery-04.jpg',title:'Bedroom',desc:'Deep cleaned floor to ceiling'},
-  {src:'assets/gallery/gallery-05.jpg',title:'Bathroom',desc:'Sanitized & streak-free'},
-  {src:'assets/gallery/gallery-06.jpg',title:'Guest Bedroom',desc:'Fresh & ready for guests'},
-  {src:'assets/gallery/gallery-07.jpg',title:'Living Space',desc:'Vacuumed, dusted & refreshed'},
-  {src:'assets/gallery/gallery-08.jpg',title:'Full Bathroom',desc:'Grout, tiles & fixtures'},
-  {src:'assets/gallery/gallery-09.jpg',title:'Formal Living',desc:'Immaculate finish throughout'},
-  {src:'assets/gallery/gallery-10.jpg',title:'Master Bath',desc:'Deep clean & full sanitization'},
-  {src:'assets/gallery/gallery-11.jpg',title:'Luxury Condo',desc:'Premium cleaning for premium spaces'},
-  {src:'assets/gallery/gallery-12.jpg',title:'Master Bedroom',desc:'Spotless from floor to ceiling'},
-  {src:'assets/gallery/gallery-13.jpg',title:'Bathroom',desc:'Marble, fixtures & glass — immaculate'},
-  {src:'assets/gallery/gallery-14.jpg',title:'Living Room',desc:'Every surface dusted & refreshed'},
-  {src:'assets/gallery/gallery-15.jpg',title:'Guest Bedroom',desc:'Clean, cozy & guest-ready'}
+  {src:'assets/gallery/gallery-01.webp',title:'Kitchen Cleaning',desc:'Cabinets, appliances & surfaces'},
+  {src:'assets/gallery/gallery-02.webp',title:'Living Room',desc:'Dusted, vacuumed & polished'},
+  {src:'assets/gallery/gallery-03.webp',title:'Family Room',desc:'Spotless floors, surfaces & décor'},
+  {src:'assets/gallery/gallery-04.webp',title:'Bedroom',desc:'Deep cleaned floor to ceiling'},
+  {src:'assets/gallery/gallery-05.webp',title:'Bathroom',desc:'Sanitized & streak-free'},
+  {src:'assets/gallery/gallery-06.webp',title:'Guest Bedroom',desc:'Fresh & ready for guests'},
+  {src:'assets/gallery/gallery-07.webp',title:'Living Space',desc:'Vacuumed, dusted & refreshed'},
+  {src:'assets/gallery/gallery-08.webp',title:'Full Bathroom',desc:'Grout, tiles & fixtures'},
+  {src:'assets/gallery/gallery-09.webp',title:'Formal Living',desc:'Immaculate finish throughout'},
+  {src:'assets/gallery/gallery-10.webp',title:'Master Bath',desc:'Deep clean & full sanitization'},
+  {src:'assets/gallery/gallery-11.webp',title:'Luxury Condo',desc:'Premium cleaning for premium spaces'},
+  {src:'assets/gallery/gallery-12.webp',title:'Master Bedroom',desc:'Spotless from floor to ceiling'},
+  {src:'assets/gallery/gallery-13.webp',title:'Bathroom',desc:'Marble, fixtures & glass — immaculate'},
+  {src:'assets/gallery/gallery-14.webp',title:'Living Room',desc:'Every surface dusted & refreshed'},
+  {src:'assets/gallery/gallery-15.webp',title:'Guest Bedroom',desc:'Clean, cozy & guest-ready'}
 ];
 let lbIdx=0;
 function openLb(i){lbIdx=i;renderLb();document.getElementById('lb').classList.add('on');document.body.style.overflow='hidden'}
